@@ -1,0 +1,21 @@
+{
+  "event": "tga-2026",
+  "status": "winners",
+  "nomineesAt": "2026-11-17T17:00:00Z",
+  "winnersAt": "2026-12-11T03:30:00Z",
+  "categories": {
+    "action": { "nominees": ["ace-combat-8", "gears-e-day", "onimusha", "phantom-blade-zero", "saros"], "winner": "phantom-blade-zero" },
+    "adventure": { "nominees": ["007-first-light", "control-resonant", "gta6", "pragmata", "re-requiem", "zelda-oot"], "winner": "gta6" },
+    "indie": { "nominees": ["big-walk", "cairn", "denshattack", "mewgenics", "mina"], "winner": "mewgenics" },
+    "rpg": { "nominees": ["ff-resonance", "fe-fortunes-weave", "mh-stories-3", "dawnwalker", "trails-sky-2"], "winner": "ff-resonance" },
+    "score": { "nominees": ["ace-combat-8", "gta6", "mixtape", "phantom-blade-zero", "zelda-oot"], "winner": "gta6" },
+    "goty": { "nominees": ["007-first-light", "control-resonant", "gta6", "phantom-blade-zero", "re-requiem", "zelda-oot"], "winner": "gta6" }
+  },
+  "crowd": {
+    "nominees": { "hits": [2, 5, 21, 40, 33, 12, 5], "total": 118 },
+    "winners": { "hits": [9, 24, 31, 27, 15, 9, 3], "total": 118, "cats": { "action": 0.38, "adventure": 0.52, "indie": 0.12, "rpg": 0.21, "score": 0.47, "goty": 0.55 } }
+  },
+  "nominees": ["007-first-light", "control-resonant", "gta6", "phantom-blade-zero", "re-requiem", "zelda-oot"],
+  "goldenJoystickWinner": null,
+  "_about": "РЕПЕТИЦИЯ, выдуманные победители и гистограмма crowd.winners. Номинанты настоящие (как в боевом файле на 17.11). Открывается только с ?lab=1: v4.html?lab=1&season=winners (пресет берёт этот файл). Памятка ночи: launch/stage3-2026-12-10.md."
+}
