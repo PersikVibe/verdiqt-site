@@ -1,18 +1,19 @@
 {
   "event": "tga-2026",
-  "status": "nominees",
+  "status": "winners",
   "nomineesAt": "2026-11-17T17:00:00Z",
-  "winnersAt": null,
+  "winnersAt": "2026-12-11T10:46:13Z",
   "categories": {
-    "action": { "nominees": ["ace-combat-8", "gears-e-day", "onimusha", "phantom-blade-zero", "saros"], "winner": null },
-    "adventure": { "nominees": ["007-first-light", "control-resonant", "gta6", "pragmata", "re-requiem", "zelda-oot"], "winner": null },
-    "indie": { "nominees": ["big-walk", "cairn", "denshattack", "mewgenics", "mina"], "winner": null },
-    "rpg": { "nominees": ["ff-resonance", "fe-fortunes-weave", "mh-stories-3", "dawnwalker", "trails-sky-2"], "winner": null },
-    "score": { "nominees": ["ace-combat-8", "gta6", "mixtape", "phantom-blade-zero", "zelda-oot"], "winner": null },
-    "goty": { "nominees": ["007-first-light", "control-resonant", "gta6", "phantom-blade-zero", "re-requiem", "zelda-oot"], "winner": null }
+    "action": { "nominees": ["ace-combat-8", "gears-e-day", "onimusha", "phantom-blade-zero", "saros"], "winner": "phantom-blade-zero" },
+    "adventure": { "nominees": ["007-first-light", "control-resonant", "gta6", "pragmata", "re-requiem", "zelda-oot"], "winner": "gta6" },
+    "indie": { "nominees": ["big-walk", "cairn", "denshattack", "mewgenics", "mina"], "winner": "mina" },
+    "rpg": { "nominees": ["ff-resonance", "fe-fortunes-weave", "mh-stories-3", "dawnwalker", "trails-sky-2"], "winner": "dawnwalker" },
+    "score": { "nominees": ["ace-combat-8", "gta6", "mixtape", "phantom-blade-zero", "zelda-oot"], "winner": "gta6" },
+    "goty": { "nominees": ["007-first-light", "control-resonant", "gta6", "phantom-blade-zero", "re-requiem", "zelda-oot"], "winner": "gta6" }
   },
   "crowd": {
-    "nominees": { "hits": [2, 5, 21, 40, 33, 12, 5], "total": 118 }
+    "nominees": { "hits": [2, 5, 21, 40, 33, 12, 5], "total": 118 },
+    "winners": { "hits": [37, 51, 27, 10, 4, 1, 0], "total": 130, "cats": { "rpg": 0.354, "goty": 0.469, "indie": 0.069, "score": 0.023, "action": 0.254, "adventure": 0.031 } }
   },
   "nominees": ["007-first-light", "control-resonant", "gta6", "phantom-blade-zero", "re-requiem", "zelda-oot"],
   "goldenJoystickWinner": null,
